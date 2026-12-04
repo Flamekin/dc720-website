@@ -9,7 +9,7 @@ title = 'December 2026 Meeting'
 
 6:30 PM – Introductions/Announcements/News
 
-7:00 PM – TBD
+7:00 PM – Open Discussion
 
 Location: 712 Main Street, Longmont, CO 80501
 
